@@ -51,4 +51,7 @@ defaults:
       share: false
       related: true
       toc: true
-      toc_sticky: true
+
+# Page Settings
+include:
+  - _pages
