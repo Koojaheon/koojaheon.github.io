@@ -1,0 +1,53 @@
+# Site Settings
+title: "KOOJAHEON"
+name: "KOOJAHEON"
+description: "Personal Portfolio & Tech Blog"
+
+url: "https://koojaheon.github.io"
+baseurl: ""
+
+locale: "ko-KR"
+timezone: Asia/Seoul
+
+# Theme Settings
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
+
+# Site Features
+search: true
+breadcrumbs: true
+
+# Markdown Settings
+markdown: kramdown
+highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Author Settings
+author:
+  name: "KOOJAHEON"
+  bio: "Personal Portfolio & Tech Blog"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/Koojaheon"
+
+# Default Settings
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: false
+      related: true
+      toc: true
+      toc_sticky: true
