@@ -32,6 +32,7 @@ plugins:
 # Author Settings
 author:
   name: "KOOJAHEON"
+  avatar: "/assets/images/profile.jpg"
   bio: "Personal Portfolio & Tech Blog"
   links:
     - label: "GitHub"
