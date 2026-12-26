@@ -38,6 +38,6 @@ Only authorized users can access the source files.
 | `run_plot_d01_3D_d01hr.sh` | [View Code](https://github.com/Koojaheon/Tools/blob/main/shell/run_plot_d01_3D_d01hr.sh) | 🔒 Private |
 
 
-## Python
+## Python Script
 
 To be updated.
