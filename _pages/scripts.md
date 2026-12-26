@@ -22,20 +22,20 @@ Only authorized users can access the source files.
 
 | Script | Source Code | Access |
 |---|---|---|
-| `transfer_wrf.sh` | [View Code](https://github.com/Koojaheon/WRF-Tools/blob/main/shell/transfer_wrf.sh) | 🔒 Private |
+| `transfer_wrf.sh` | [View Code](https://github.com/Koojaheon/Tools/blob/main/shell/transfer_wrf.sh) | 🔒 Private |
 
 ### WRF Post-processing
 
 | Script | Source Code | Access |
 |---|---|---|
-| `run_WRFtoMap3D_d01hr.sh` | [View Code](https://github.com/Koojaheon/WRF-Tools/blob/main/shell/run_WRFtoMap3D_d01hr.sh) | 🔒 Private |
+| `run_WRFtoMap3D_d01hr.sh` | [View Code](https://github.com/Koojaheon/Tools/blob/main/shell/run_WRFtoMap3D_d01hr.sh) | 🔒 Private |
 
 ### WRF Visualization
 
 | Script | Source Code | Access |
 |---|---|---|
-| `run_plot_d01_3D_d12hr.sh` | [View Code](https://github.com/Koojaheon/WRF-Tools/blob/main/shell/run_plot_d01_3D_d12hr.sh) | 🔒 Private |
-| `run_plot_d01_3D_d01hr.sh` | [View Code](https://github.com/Koojaheon/WRF-Tools/blob/main/shell/run_plot_d01_3D_d01hr.sh) | 🔒 Private |
+| `run_plot_d01_3D_d12hr.sh` | [View Code](https://github.com/Koojaheon/Tools/blob/main/shell/run_plot_d01_3D_d12hr.sh) | 🔒 Private |
+| `run_plot_d01_3D_d01hr.sh` | [View Code](https://github.com/Koojaheon/Tools/blob/main/shell/run_plot_d01_3D_d01hr.sh) | 🔒 Private |
 
 
 ## Python
