@@ -8,6 +8,9 @@ main:
   - title: "Projects"
     url: /projects/
 
+  - title: "Scripts"
+    url: /scripts/
+
   - title: "Blog"
     url: /posts/
 
