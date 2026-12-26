@@ -31,13 +31,6 @@ data processing, visualization, and automation.
 | `run_plot_d01_3D_d12hr.sh` | [Download](/assets/scripts/shell/run_plot_d01_3D_d12hr.sh) |
 | `run_plot_d01_3D_d01hr.sh` | [Download](/assets/scripts/shell/run_plot_d01_3D_d01hr.sh) |
 
-### Animation Generation
-
-| Script | Download |
-|---|---|
-| `auto_plot_fig_webm.sh` | [Download](/assets/scripts/shell/auto_plot_fig_webm.sh) |
-| `auto_plot_fig_gif.sh` | [Download](/assets/scripts/shell/auto_plot_fig_gif.sh) |
-
 ## Python
 
 To be updated.
